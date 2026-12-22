@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="C3NLP @ ACL 2026">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="C3NLP @ ACL 2026" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://c3nlp.github.io/2026/" />
+    <meta property="og:image" content="" />
+    <meta name="og:description" content="">
+
+    <!-- Twitter -->
+    <meta name="twitter:title" content="C3NLP @ ACL 2026">
+    <meta name="twitter:description" content="">
+    <meta name="twitter:image" content="">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://c3nlp.github.io/2026/">
+
+    <title>C3NLP@ACL 2026</title>
+
+    <link rel="icon" href="/img/acl_logo.png" type="image/x-icon">
+
+    <!-- Bootstrap Core CSS -->
+    <link rel="stylesheet" href="/css/bootstrap.min.css" type="text/css">
+
+    <!-- Custom Fonts -->
+    <link
+        href='https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800'
+        rel='stylesheet' type='text/css'>
+    <link
+        href='https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic,900,900italic'
+        rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="/font-awesome/css/font-awesome.min.css" type="text/css">
+
+    <!-- Plugin CSS -->
+    <link rel="stylesheet" href="/css/animate.min.css" type="text/css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/main.css" type="text/css">
+
+</head>
+</head>
+
+<body id="page-top">
+  <style>
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    #mainNav .container-fluid {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+</style>
+
+
+<nav id="mainNav" class="navbar navbar-default navbar-fixed-top">
+    <div class="container-fluid" style="background-color: #f2f3f5">
+        <div class="navbar-header">
+            <!-- 导航栏折叠按钮 -->
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="#"></a>
+        </div>
+        <!-- 收起的导航项 -->
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav navbar-right"> <!-- Add navbar-right to align items to the right -->
+                <li><a class="page-scroll" href="#workshop" data-toggle="collapse" data-target=".navbar-collapse.in">Home</a></li>
+                <!-- <li><a href="../" data-toggle="collapse" data-target=".navbar-collapse.in">Main Site</a></li> -->
+                <li><a class="page-scroll" href="#cfp" data-toggle="collapse" data-target=".navbar-collapse.in">CFP</a></li>
+                <li><a class="page-scroll" href="#dates" data-toggle="collapse" data-target=".navbar-collapse.in">Important Dates</a></li>
+                <li><a class="page-scroll" href="#schedule" data-toggle="collapse" data-target=".navbar-collapse.in">Schedule</a></li>
+                
+                <li><a class="page-scroll" href="#organizers" data-toggle="collapse" data-target=".navbar-collapse.in">Committee</a></li>
+                <li><a class="page-scroll" href="#speakers" data-toggle="collapse" data-target=".navbar-collapse.in">Speakers</a></li>
+                <li><a class="page-scroll" href="#sponsorship" data-toggle="collapse" data-target=".navbar-collapse.in">Sponsorship</a></li>
+                <li><a class="page-scroll" href="#accept_papers" data-toggle="collapse" data-target=".navbar-collapse.in">Accepted Papers</a></li>
+                <li><a class="page-scroll" href="#previous" data-toggle="collapse" data-target=".navbar-collapse.in">Previous Workshops</a></li>
+                <li><a class="page-scroll" href="#contact" data-toggle="collapse" data-target=".navbar-collapse.in">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- 加载jQuery和Bootstrap的JavaScript -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <style>
+    .bg-gray li {
+        font-size: 18px;
+    }
+</style>
+
+<section class="workshop-section" id="workshop">
+    <div class="container text-center" style="position: relative;
+            background-image:
+              linear-gradient(rgba(0,0,0,.3), rgba(0,0,0,.3)),
+              url('/img/san_diego.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,.2);
+            overflow: hidden;">
+        <a href="https://unsplash.com/@kajhinkson?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">
+            <p
+                style="position: absolute; bottom: 10px; right: 10px; margin: 0; font-size: 14px; color: white; background-color: rgba(0, 0, 0, 0.5); padding: 5px 10px; border-radius: 5px;">
+                Photo by Frank Mckenna
+            </p>
+        </a>
+        <div class="row" style="position: absolute; top: 50%; transform: translateY(-50%); width: 100%; z-index: 2;">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-heading" style="color: rgb(255, 255, 255); font-size: 54px; z-index: 2;">
+                    <strong>Welcome!</strong>
+                </h2>
+                <hr class="primary" style="border-color: #fefdfd;">
+                <p></p>
+                <p class="text-faded" style="color: rgb(255, 254, 254); font-size: 30px; z-index: 2;">
+                    Welcome to the <strong>4<sup>th</sup> Workshop on Cross-Cultural Considerations in NLP
+                        (C3NLP)</strong> Co-located with <a target="_blank" href="https://2026.aclweb.org/">ACL
+                        2026</a>, San Diego, USA.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<style>
+    .workshop-section {
+        position: relative;
+        background-size: cover;
+        height: 450px;
+    }
+
+    .highlight-box {
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        border-radius: 8px;
+        padding: 15px;
+        background-color: #f8f9fa;
+        margin-bottom: 15px;
+    }
+</style>
+
+<section class="bg-gray" id="cfp">
+    <div class="container text-center">
+        <div class="row">
+            <div class="call-to-action">
+                <!-- <br>
+            <p class="bg-gray highlight-box" align="justify"><b>Funding Support for Workshop Attendance</b>: We are pleased to offer limited funding support for workshop attendees. If you require financial assistance, please fill out the <a target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLSf8J6pg_GWZ2tjlhuWQEaBEnqBCP3fQy-GOettBmQ-Wmr8TrA/viewform?usp=dialog">Application Form</a> by March 30 at 23:59 AoE. We will notify applicants before the early registration deadline. </p>
+            <br> -->
+                <h2>CALL FOR PAPERS</h2>
+                <hr class="primary">
+            </div>
+        </div>
+        <div class="row no-gutter">
+            <div class="col-md-12 text-center">
+                <p class="bg-gray" align="justify">Natural Language Processing has seen impressive gains in recent
+                    years. This research includes the demonstration by NLP models to have turned into useful
+                    technologies with improved capabilities, measured in terms of how well they match human behavior
+                    captured in web-scale language data or through annotations. However, human behavior is inherently
+                    shaped by the cultural contexts humans are embedded in, the values and beliefs they hold, and the
+                    social practices they follow, part of which will be reflected in the data used to train NLP models,
+                    and the behavior these NLP models exhibit. Not accounting for this factor could cause incongruencies
+                    and misalignments between the cultural contexts that underpin the NLP model development process and
+                    the multi-cultural ecosystems they are expected to operate in. These misalignments may result in
+                    various harms, including barriers to those from under-represented cultures, violating cultural norms
+                    and values, and erasure of cultural knowledge. </p>
+                <p class="bg-gray" align="justify">While recent work in the field has started to acknowledge this issue,
+                    it is important to build a long-term research agenda for the NLP community around (1) deeper
+                    understanding of how global cultures and NLP technologies intersect, in a way that goes beyond
+                    multi-lingual and cross-lingual research, (2) how to detect, measure, and attempt to mitigate
+                    potential biases and harms in NLP technology in ways that reflect local cultures and values, and (3)
+                    how to build more cross-culturally competent NLP systems. This agenda requires looking beyond the
+                    NLP community, bringing in multi-disciplinary expertise to shape the inquiries in this important
+                    area. </p>
+                <p class="bg-gray" align="justify">We propose this workshop as a way to bring together the growing
+                    number of NLP researchers interested in this topic, along with a community of scholars with
+                    multi-disciplinary expertise spanning linguistics, social sciences, and cultural anthropology. Our
+                    aim is to build this important inquiry within NLP on a solid basis of cultural theories from social
+                    sciences. To this end, the workshop program will focus on the following themes: Inclusivity and
+                    Representation of cultures in NLP, Cultural harms of NLP technologies, and Culture Sensitive lens on
+                    Social Biases and Harms in NLP. We invite papers on topics including the following (but not limited
+                    to):</p>
+                <ul class="bg-gray" align="left">
+                    <li>How does culture shape NLP data, annotations, models, and applications?</li>
+                    <li>How can we use methods from social sciences to study the cultural impacts of NLP?</li>
+                    <li>How to incorporate cultural knowledge in NLP data and models in recurrent/dynamic ways?</li>
+                    <li>How can we detect and mitigate cultural harms of NLP technology?</li>
+                    <li>How does NLP technology reflect and/or reinforce cultural values and stereotypes?</li>
+                    <li>How can we develop NLP technology in a way that is representative of global cultures?</li>
+                    <li>How can we effectively involve annotators from across cultural contexts in NLP research?</li>
+                    <li>How can NLP data collection methods be improved to better capture cultural differences?</li>
+                    <li>What are the perceptions of NLP tasks of crowd workers from different cultures?</li>
+                    <li>How can NLP technology impact the way we think about language and culture?</li>
+                    <li>How to build bridges between NLP researchers, linguists, and language communities?</li>
+                    <li>How can multi-modal models accurately capture, represent and enhance cultural expressions?</li>
+                    <li>What can we learn from low-resource cultures that could improve NLP technologies?</li>
+                    <!-- <li><u>Both short paper and long papers are welcomed. </u></li> -->
+                </ul>
+                <p class="bg-gray" align="justify"><b>Requirements for Direct Submission</b>: Both short papers and long
+                    papers are welcome, and must follow all of the <a
+                        href="https://2026.aclweb.org/calls/main_conference_papers/#paper-submission-details">ACL paper
+                        submission requirements</a>.
+                </p>
+                <br>
+                <p class="bg-gray" align="justify"><b>Submission Link: </b></p>
+                <ul class="bg-gray" align="left">
+                    <li> <a target="_blank" href="https://openreview.net/group?id=aclweb.org/ACL/2026/Workshop/C3NLP">Direct Submission</a> for Full peer-review (Archival and Non-archival)</li>
+                    <li> <a target="_blank" href="https://openreview.net/group?id=aclweb.org/ACL/2026/Workshop/C3NLP_ARR_Commitment">ARR Submission</a> for Already peer-reviewed through ACL Rolling Review (ARR)</li>
+                    <li> <a target="_blank" href="https://forms.gle/VLHzyrh7hUvDtBax7">Google Forms</a> for Already accepted/published elsewhere (Non-archival)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+  <section class="bg-gray" id="dates">
+
+    <div class="container">
+
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-heading">IMPORTANT DATES</h2>
+                <hr class="primary">
+            </div>
+        </div>
+        <div class="row no-gutter">
+            <table style="width: 100%; font-size: 18px;">
+                <tbody>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <th class="th-1-Width">Event</th>
+                        <th style="text-align: left;">Date</th>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td rowspan="3" style="text-align: left;">Full peer-review (Archival and Non-archival)</td>
+                        <td>Submission deadline: <s>March 20, 2026</s> Extended to March 27, 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td>Notification of acceptance: <s>April 28, 2026</s> <b>April 30, 2026</b></td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td>Camera-ready paper due: May 12, 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td rowspan="4" style="text-align: left;">Already peer-reviewed through ARR</td>
+                        <td>Last ARR submission deadline: January 5, 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td>Commitment deadline: April 10, 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td>Notification of acceptance: <s>April 28, 2026</s> <b>April 30, 2026</b></td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td> Camera-ready paper due: May 12, 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td rowspan="2" style="text-align: left;">Already accepted/published (Non-archival)</td>
+                        <td>Submission deadline: <b>May 18, 2026</b></td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td>Notification of acceptance: May 25, 2026</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td rowspan="2" style="text-align: left;">Workshop</td>
+                        <td>Registration: TBA (Early registration deadline: TBA)</h>
+                        </td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid black; height: 30px">
+                        <td>Workshop: July 4, 2026</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <br>
+            <p class="bg-gray" align="justify">All deadlines are 23:59 <a
+                    href="https://www.timeanddate.com/time/zone/timezone/utc-12" target="_blank">UTC -12h</a> (anywhere
+                on earth) unless stated otherwise.</p>
+
+        </div>
+
+    </div>
+</section>
+
+  <style>
+    .schedule-section {
+        position: relative;
+        background-size: cover;
+        height: auto;
+        padding: 50px 0;
+    }
+    .highlight-box {
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        border-radius: 8px;
+        padding: 15px;
+        background-color: #f8f9fa;
+        margin-bottom: 15px;
+    }
+    .iframe-container {
+        position: relative;
+        overflow: hidden;
+        padding-top: 56.25%; /* 16:9 Aspect Ratio */
+    }
+    .iframe-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+    }
+</style>
+
+<section class="bg-gray schedule-section" id="schedule">
+    <div class="container text-center">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-heading">Program Schedule</h2>
+                <hr class="primary">
+            </div>
+        </div>
+        <div class="row no-gutter">
+            <div class="col-md-12 text-center">
+                <!-- <p class="bg-gray highlight-box" align="justify">
+                    Below is the detailed program schedule for the <strong>3<sup>rd</sup> Workshop on Cross-Cultural Considerations in NLP (C3NLP)</strong>. The schedule is subject to updates, so please check back regularly for the latest information.
+                </p> -->
+                <div class="iframe-container">
+                    <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQKk_CYf8Ibgh_R-kylTYDvAnWcycX-zlc-prRy33SNnmWnA9xXmzQPfqhJzKwZm1RVRNvXw85yztFe/pubhtml?gid=330122627&single=true"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+  <section class="bg-gray" id="speakers">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-heading">INVITED SPEAKERS & PANELISTS</h2>
+                <hr class="primary">
+            </div>
+        </div>
+
+        <!-- Speaker 1: Monojit Choudhury -->
+        <div class="row speaker-profile">
+            <div class="col-md-3 text-center">
+                <a href="https://helenagomez-adorno.github.io/" target="_blank">
+                <img src="/img/portfolio/helena.jpg" class="speaker-img" alt="">
+                <h3 class="speaker-name">Helena Gómez Adorno</h3>
+                <p class="speaker-position">Professor<br>National Autonomous University of Mexico (UNAM)</p></a>
+            </div>
+            <div class="col-md-9">
+                <div class="speaker-content">
+                    <div class="bio">
+                        <p><strong>Helena Gómez Adorno</strong> is a professor at the Research Institute in Applied Mathematics and Systems (IIMAS), UNAM. She earned her Ph.D. in Computer Science from the Center for Computing Research in Mexico. Her research focuses on natural language processing (NLP) and information retrieval, with work spanning clinical NLP, semantic similarity, authorship analysis, and opinion mining on social media. She is a member of the Mexican National System of Researchers (SNII) of the Mexican Research Department. Dr. Gómez Adorno has published extensively in conferences and journals in NLP, has mentored numerous students, and has served as program chair, area chair, and reviewer for various national and international NLP conferences. She is an active board member of the ACL.</p>
+                    </div>
+                    <div class="talk-details">
+                        <p><strong>Title:</strong> Beyond Spanish: Cultural Grounding for Latin American NLP</p>
+                        <p><strong>Abstract:</strong> Large language models can work in many languages, but that does not mean they really understand the cultures behind those languages. This talk, will discuss why NLP needs to move beyond simply supporting Spanish and pay closer attention to the cultural and social diversity of Latin America. We will focus on how local knowledge, community-based data, retrieval methods, and better evaluation can help us understand where current models fail and how we can make them more useful for specific communities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Speaker 5:  -->
+        <div class="row speaker-profile">
+            <div class="col-md-3 text-center">
+                <a href="https://rudinger.github.io/" target="_blank">
+                <img src="/img/portfolio/rachel.jpg" class="speaker-img" alt="">
+                <h3 class="speaker-name">Rachel Rudinger</h3>
+                <p class="speaker-position">Associate Professor<br>University of Maryland</p></a>
+            </div>
+            <div class="col-md-9">
+                <div class="speaker-content">
+                    <div class="bio">
+                        <p><strong>Rachel Rudinger </strong> is an Associate Professor of Computer Science at the University of Maryland. Her research interests lie in the areas of natural language understanding, commonsense reasoning, computational semantics/pragmatics, and issues of sociocultural fairness in NLP systems. She is a recipient of the National Science Foundation CAREER Award and holds a Ph.D. in Computer Science from Johns Hopkins University.</p>
+                    </div>
+                    <div class="talk-details">
+                        <p><strong>Title:</strong> Like Nailing Jello to the Wall? Challenges for Evaluating Common Sense and Cultural Consensus
+                        </p>
+                        <p><strong>Abstract:</strong> Common-sense reasoning, or the ability to draw inferences about everyday situations, inherently involves reasoning under uncertainty. Because notions of what constitutes a "correct" inference in common-sense reasoning can be difficult to pin down, this presents challenges for the construction of evaluation datasets. In particular, cross-cultural differences and cognitive biases are important factors of variation for how annotators judge the plausibility of situational outcomes. In this talk, I will discuss some of my lab's research efforts to study and address these challenges for evaluation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    <style>
+        .speaker-profile {
+            margin: 30px 0;
+            padding: 25px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            font-size: 10px;
+        }
+        
+        .speaker-profile:hover {
+            transform: translateY(-5px);
+        }
+        
+        .speaker-img {
+            border-radius: 50%;
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border: 5px solid #f5f5f5;
+            margin-bottom: 15px;
+        }
+        
+        .speaker-content {
+            text-align: justify;
+            line-height: 1.6;
+            font-size: 14px; /* Smaller base font size */
+        }
+
+        .speaker-name {
+            color: #2C3E50;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            font-size: 18px; /* Smaller name size */
+        }
+
+        .speaker-position {
+            color: #777;
+            margin-bottom: 15px;
+            font-size: 15px; /* Smaller position text */
+        }
+
+        .bio p {
+            font-size: 15px; /* Smaller biography text */
+            margin-bottom: 15px;
+        }
+
+        .talk-details h4 {
+            color: #1B60AA;
+            margin-bottom: 15px;
+            font-size: 16px; /* Smaller talk title */
+        }
+
+        .talk-details p {
+            font-size: 15px; /* Smaller abstract text */
+        }
+
+        /* Adjust paragraph spacing */
+        p {
+            margin-bottom: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .speaker-profile {
+                padding: 15px;
+                text-align: center;
+            }
+            
+            .speaker-content {
+                text-align: left;
+                margin-top: 20px;
+            }
+        }
+    </style>
+</section>
+  <style>
+
+.organizers-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 20px; 
+}
+
+.organizer {
+    flex: 1 1 calc(25% - 20px); 
+    max-width: 350px; 
+    text-align: center; 
+    padding: 10px; 
+    box-sizing: border-box; 
+}
+
+.organizer img {
+    width: 128px;
+    height: 128px;
+    border-radius: 50%; 
+    object-fit: cover;
+}
+
+.organizer h3 {
+    font-size: 24px;
+    margin: 10px 0 5px; 
+}
+
+.organizer p {
+    font-size: 16px;
+    line-height: 1.4; 
+}
+
+.reviewer {
+    display: flex;
+    flex-wrap: wrap;
+}
+.item {
+    width: 50%;
+    padding: 1px;
+    box-sizing: border-box;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1;
+}
+.item::before {
+    content: "• ";
+    font-weight: bold;
+}
+.name {
+    font-size: 19px;
+}
+
+</style>
+
+
+<section class="bg-gray" id="organizers">
+    <div class="container text-center">
+        <div class="row">
+            <div class="call-to-action">
+                <h2>ORGANIZING COMMITTEE</h2>
+                <hr class="primary">
+            </div>
+        </div>
+        <div class="row no-gutter">
+            <div class="organizers-container">
+                <div class="organizer">
+                    <a href="https://cs.stanford.edu/~vinod/" target="_blank">
+                    <img src="/img/portfolio/vinod.png" alt="Vinod" />
+                    <h3>Vinodkumar Prabhakaran</h3></a>
+                    <p>Staff Research Scientist<br> Google Research</p>
+                </div>
+                <div class="organizer">
+                    <a href="https://sunipa.github.io/" target="_blank">
+                    <img src="/img/portfolio/sunipa.jpg" alt="Sunipa" />
+                    <h3>Sunipa Dev</h3></a>
+                    <p>Senior Research Scientist<br> Google Research</p>
+                </div>
+                <div class="organizer">
+                    <a href="https://benotti.github.io/" target="_blank">
+                    <img src="/img/portfolio/luciana.jpeg" alt="Luciana" />
+                    <h3>Luciana Benotti</h3></a>    
+                    <p>Associate Professor <br> Universidad Nacional de Córdoba</p>
+            </div>
+            <div class="organizer">
+                <a href="https://danielhers.github.io/" target="_blank">
+                <img src="/img/portfolio/daniel.jpg" alt="Daniel" />
+                <h3>Daniel Hershcovich</h3></a> 
+                <p>Assistant Professor <br> University of Copenhagen</p>
+            </div>
+            <div class="organizer">
+                <a href="https://yongcaoplus.github.io/" target="_blank">
+                <img src="/img/portfolio/yong.png" alt="Yong" />
+                <h3>Yong Cao</h3></a>   
+                <p>Postdoc Researcher <br> University of Tübingen</p>
+            </div>   
+            <div class="organizer">
+                <a href="https://lizhou21.github.io/" target="_blank">
+                <img src="/img/portfolio/li.jpg" alt="Li" />
+                <h3>Li Zhou</h3></a>    
+                <p>Postdoc Researcher <br> The Chinese University of Hong Kong, Shenzhen</p>
+            </div>  
+            <div class="organizer">
+                <a href="https://ifeadebara.com/" target="_blank">
+                <img src="/img/portfolio/ife.png" alt="Ife" />
+                <h3>Ife Adebara</h3></a>    
+                <p>PhD Student <br> University of British Columbia</p>
+            </div> 
+            <div class="organizer">
+                <a href="https://boleima.github.io/ " target="_blank">
+                <img src="/img/portfolio/bolei_2_1_1_format_m.png" alt="Bolei" />
+                <h3>Bolei Ma</h3></a>    
+                <p>PhD Student <br> LMU Munich</p>
+            </div>
+        </div>
+
+    </div>
+
+
+</section>
+
+<!-- <section class="bg-gray" id="reviewers">
+    <div class="container text-center">
+    <div class="row">
+        <div class="call-to-action">
+            <h2>PROGRAM COMMITTEE</h2>
+            <hr class="primary">
+        </div>
+        <div class="reviewer">
+            <p class="item"><span class="name">Nikola Ljubešić</span> - Jožef Stefan Institute</p>
+            <p class="item"><span class="name">Nithish Kannen</span> - Google DeepMind</p>
+            <p class="item"><span class="name">Michael Bloodgood</span> - The College of New Jersey</p>
+            <p class="item"><span class="name">Aida Mostafazadeh Davani</span> - Research, Google</p>
+            <p class="item"><span class="name">Kevin Robinson</span> - Google</p>
+            <p class="item"><span class="name">Bin Wang</span> - I2R, A*STAR</p>
+            <p class="item"><span class="name">Shravan Nayak</span> - Université de Montréal</p>
+            <p class="item"><span class="name">Steven R Wilson</span> - University of Michigan - Flint</p>
+            <p class="item"><span class="name">Mehar Bhatia</span> - Mila - Quebec Artificial Intelligence Institute</p>
+            <p class="item"><span class="name">Charvi Rastogi</span> - Google</p>
+            <p class="item"><span class="name">Agrima Seth</span> - University of Michigan - Ann Arbor</p>
+            <p class="item"><span class="name">Kiki Ferawati</span> - Universitas Sebelas Maret</p>
+            <p class="item"><span class="name">Sunny Rai</span> - University of Pennsylvania</p>
+            <p class="item"><span class="name">Aubrie Amstutz</span> - Apple</p>
+            <p class="item"><span class="name">Sidney Wong</span> - University of Canterbury</p>
+            <p class="item"><span class="name">A. Seza Doğruöz</span> - Ghent University</p>
+            <p class="item"><span class="name">Partha Talukdar</span> - Google Research</p>
+            <p class="item"><span class="name">Preetam Prabhu Srikar Dammu</span> - University of Washington</p>
+            <p class="item"><span class="name">Taelin Karidi</span> - Hebrew University of Jerusalem</p>
+            <p class="item"><span class="name">Guijin Son</span> - Yonsei University</p>
+            <p class="item"><span class="name">Razan Baltaji</span> - University of Illinois at Urbana Champaign</p>
+            <p class="item"><span class="name">Alice Oh</span> - KAIST</p>
+            <p class="item"><span class="name">Nathan Oken Hodas</span> - Information Sciences Institute</p>
+            <p class="item"><span class="name">Kristen Johnson</span> - Michigan State University</p>
+            <p class="item"><span class="name">Luis Chiruzzo</span> - Universidad de la República - Uruguay</p>
+            <p class="item"><span class="name">Dan Simonson</span> - BlackBoiler, Inc.</p>
+            <p class="item"><span class="name">Laura Alonso Alemany</span> - Universidad Nacional de Córdoba</p>
+            <p class="item"><span class="name">Shangrui Nie</span> - Universität Bonn</p>
+            <p class="item"><span class="name">Rifki Afina Putri</span> - Universitas Gadjah Mada</p>
+            <p class="item"><span class="name">Junho Myung</span> - KAIST</p>
+            <p class="item"><span class="name">Valerio Basile</span> - University of Turin</p>
+            <p class="item"><span class="name">Dipankar Srirag</span> - University of New South Wales</p>
+            <p class="item"><span class="name">Nisansa de Silva</span> - University of Moratuwa</p>
+            <p class="item"><span class="name">Siddhesh Milind Pawar</span> - Copenhagen University</p>
+            <p class="item"><span class="name">Dan Goldwasser</span> - Purdue University</p>
+            <p class="item"><span class="name">Yuu Jinnai</span> - CyberAgent, Inc.</p>
+            <p class="item"><span class="name">Nayeon Lee</span> - KAIST</p>
+            <p class="item"><span class="name">Akhila Yerukola</span> - Carnegie Mellon University</p>
+            <p class="item"><span class="name">Shreya Havaldar</span> - University of Pennsylvania</p>
+            <p class="item"><span class="name">Nedjma Ousidhoum</span> - Cardiff University</p>
+            <p class="item"><span class="name">Shaily Bhatt</span> - Carnegie Mellon University</p>
+            <p class="item"><span class="name">Steve DeNeefe</span> - RWS Language Weaver</p>
+        </div>
+    </div>
+    </div>
+</section> -->
+
+  <!-- Sponsors Section -->
+<section class="bg-gray" id="sponsorship">
+  <div class="container text-left">
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <!-- Title -->
+        <h2>OUR SPONSORS</h2>
+        <hr class="primary">
+
+        <!-- Sponsors Section -->
+        <div style="display: flex; justify-content: center; align-items: center; gap: 60px; flex-wrap: wrap; margin-top: 60px;">
+            <!-- <div style="display: flex; justify-content: center; align-items: center; gap: 100px;">
+              <div style="width: 230px; height: 230px; display: flex; justify-content: center; align-items: center; background: #ffffff; border-radius: 1px; box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);">
+                <img src="/img/sponsors/apple.jpeg" alt="Apple" style="max-width: 100%; max-height: 100%;">
+              </div>
+            </div> -->
+            <div style="width: 230px; height: 230px; display: flex; justify-content: center; align-items: center; background: #ffffff; border-radius: 1px; box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);">
+              <img src="/img/sponsors/google.jpg" alt="Google" style="max-width: 100%; max-height: 100%;">
+            </div>
+            <div style="width: 230px; height: 230px; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border-radius: 8px; box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);">
+              <!-- <div style="font-size: 18px; color: #545454; margin-bottom: 10px;">Gold Sponsor</div> -->
+              <div style="font-size: 36px; font-weight: 500;">Apple</div>
+            </div>
+
+        <br>
+        <!-- Gold Sponsor Text -->
+        <h3 style="margin-top: 60px;">Gold Sponsors</h3>
+      </div>
+<br>
+    </div>
+
+    <!-- Sponsorship Tiers -->
+    <div class="row no-gutter">
+      <div class="col-md-12 text-left">
+        <h3 class="section-heading" style="margin-top: 2rem;"><strong>Sponsorship Tiers</strong></h3>
+      </div>
+
+      <!-- Platinum -->
+      <div class="col-md-12">
+        <p class="sponsor-tier-title">
+          <strong>Platinum <span class="tier-price">($3,000)</span></strong>
+        </p>
+        <p class="sponsor-description">
+          This is a great way to position your company or organisation as a thought leader in the field of
+          cross-cultural considerations in NLP,
+          signalling to researchers, civil society, competitors and buyers your commitment to furthering social-oriented
+          research that benefits all of us.
+          <br><br>
+          Your company name will feature in our recordings, on the website and in the Proceedings. We will explicitly
+          acknowledge and thank you for your support of
+          C3NLP@ACL.
+        </p>
+        <ul class="sponsor-list">
+          <li>Large Logo on Website (with hyperlink)</li>
+          <li>Large Logo in Proceedings</li>
+          <li>Invitation to attend the workshop</li>
+          <li>Company name in recording description</li>
+          <li>Acknowledgement at the beginning and end of the workshop</li>
+        </ul>
+      </div>
+
+      <!-- Gold -->
+      <div class="col-md-12">
+        <p class="sponsor-tier-title">
+          <strong>Gold <span class="tier-price">($2,000)</span></strong>
+        </p>
+        <p class="sponsor-description">
+          This is our mid-tiered package and will still give you great exposure to our attendees. Unlike Platinum, the
+          company logos will be sized slightly smaller.
+          But you will still get access to the community and be able to demonstrate your commitment to the topic.
+        </p>
+        <ul class="sponsor-list">
+          <li>Large Logo on Website (with hyperlink)</li>
+          <li>Medium Logo in Proceedings</li>
+          <li>Invitation to attend the workshop</li>
+          <li>Company name in recording description</li>
+          <li>Acknowledgement at the beginning and end of the workshop</li>
+        </ul>
+      </div>
+
+      <!-- Silver -->
+      <div class="col-md-12">
+        <p class="sponsor-tier-title">
+          <strong>Silver <span class="tier-price">($1,000)</span></strong>
+        </p>
+        <p class="sponsor-description">
+          This is our smallest package and is an excellent way to first explore the C3NLP community and learn more about
+          our exciting programme of research.
+          With all packages, you are able to meet with the Workshop organisers and find out more about how to position
+          your company within C3NLP,
+          which can be particularly useful for first-time sponsors.
+        </p>
+        <ul class="sponsor-list">
+          <li>Medium Logo on Website (with hyperlink)</li>
+          <li>Medium Logo in Proceedings</li>
+          <li>Company name in recording description</li>
+          <li>Acknowledgement at the beginning and end of the workshop</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+  <style>
+    .workshop-section {
+        position: relative;
+        background-size: cover;
+        height: 450px; 
+    }
+    .highlight-box {
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        border-radius: 8px;
+        padding: 15px;
+        background-color: #f8f9fa;
+        margin-bottom: 15px;
+    }
+    .paper-title {
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+    .paper-author {
+        font-style: italic;
+        font-size: 18px; /* h2 equivalent size */
+        margin-bottom: 20px;
+        color: #555;
+    }
+    .paper-list {
+        text-align: left;
+        margin-bottom: 30px;
+    }
+    .paper-item {
+        margin-bottom: 25px;
+    }
+    .category-heading {
+        background-color: #f2f3f5;
+        padding: 10px 15px;
+        border-radius: 5px;
+        margin: 30px 0 20px 0;
+        font-weight: bold;
+        color: #2C3E50;
+    }
+</style>
+
+<section class="bg-gray" id="accept_papers">
+    <div class="container text-center">
+        <div class="row">
+          <div class="call-to-action">
+            <br>
+            <h2>ACCEPTED PAPERS</h2>
+            <hr class="primary">
+          </div>
+        </div>
+
+        <div class="row no-gutter">
+            <div class="col-md-12">
+                <h3 class="category-heading">Archival</h3>
+                
+                <div class="paper-list">
+                    <div class="paper-item">
+                        <p class="paper-title">Annotation as Cultural Interpretation: Rethinking Data Labeling in NLP</p>
+                        <p class="paper-author">Wajdi Zaghouani</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Somatic in the East, Psychological in the West?: A Clinically-Grounded Evaluation of Cross-Cultural Depression Symptoms in LLMs</p>
+                        <p class="paper-author">Shintaro Sakai, Jisun An, Migyeong Kang, Haewoon Kwak</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">GCCLA: Graph-Conditioned Cross-Lingual Adaptation of Large Language Models Under Extreme Data Scarcity (A Case Study in Tigrigna)</p>
+                        <p class="paper-author">Hagos Gebremedhin Gebremeskel, Chong Feng, Asefa Mebrahtu Abera</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">LLM-Adapted Colombian Spanish Lexicography: Proficiency Control, Hallucination, and Cultural Distortion</p>
+                        <p class="paper-author">Johnatan E. Bonilla</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Soft Prompts for Adapting LLMs to Cultural Commonsense Knowledge</p>
+                        <p class="paper-author">Gabrielle Le Bellier, Marine Carpuat, Benoît Sagot, Chloé Clavel</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">The Mirage of Diversity: Unmasking the Cultural Vocabulary Ceiling in LLMs</p>
+                        <p class="paper-author">Soumedhik Bharati, Shibam Mandal, Subhrajit Mukherjee</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">The American Palimpsest: Quantifying South Asian English Dialect Erasure in LLMs</p>
+                        <p class="paper-author">Soumedhik Bharati, Shibam Mandal, Swarup Kr Ghosh, Sayani Mondal</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Toward Culturally Grounded Natural Language Processing</p>
+                        <p class="paper-author">Sina Bagheri Nezhad</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">TabletCraft: Bridging a 4,000-Year Cultural Gap with Bidirectional Akkadian NMT and Cuneiform Rendering</p>
+                        <p class="paper-author">Zhaohui Wang</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Lost in Translation? How Language Shapes Responsibility Attribution in Large Language Models</p>
+                        <p class="paper-author">Pavithra P M Nair, Gilad Gressel, Krishnashree Achuthan</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Ontology-oriented lexico-semantic modeling and neural classification of Chinese chéngyǔ: A culture-aware NLP</p>
+                        <p class="paper-author">Lian CHEN</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Sorry, Can't Help You: How Large Language Models Judge Failures to Help Across Languages</p>
+                        <p class="paper-author">Pavithra P M Nair, Gilad Gressel, Krishnashree Achuthan</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Does Reasoning Kill the Joke? Long-Context Humor Understanding in Hindi</p>
+                        <p class="paper-author">Kaveri Anuranjana, Navya Shrivastava, Atharv Johar, Rishabh Sabharwal, Gautam Ranka, Aryan Lunawat, Punit Rathore, Radhika Mamidi</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">One Style Fits All? Cultural Values Embedded in Conversational AI via a People-Pleasing Lens</p>
+                        <p class="paper-author">Yi-Jun Chen, I-Tsen Hsieh, Li-Wun Chang</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Beyond Monolithic Culture: Evaluating Understandability of Online Text Across Cultural Dimensions</p>
+                        <p class="paper-author">Saurabh Kumar Pandey, Harshit Gupta, Sougata Saha, Monojit Choudhury</p>
+                    </div>
+                </div>
+
+                <h3 class="category-heading">Non-Archival</h3>
+                
+                <div class="paper-list">
+                    
+                    <div class="paper-item">
+                        <p class="paper-title">Culture by Design : A Sociotechnical Framework for Culturally Grounded AI for Mental Health</p>
+                        <p class="paper-author">Sunny Rai, Elizabeth C. Stade, Graise Zhou, Neil Sehgal, Simone H. Schriger, Sara Gerke, Lyle Ungar, Sharath Chandra Guntuku</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Adaptive Data Collection for Latin-American Community-sourced Evaluation of Stereotypes (LACES)</p>
+                        <p class="paper-author">Guido Ivetta, Pietro Palombini, Sofia Martinelli, Marcos J Gomez, M Emilia Echeveste, Sunipa Dev, Vinodkumar Prabhakaran, Luciana Benotti</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Indigenous Inheritances: Integrating Traditional Ecological Knowledge into Wildfire Mitigation</p>
+                        <p class="paper-author">Ivory Yang, Hefan Zhang, Wenhua Liang, William Dinauer, Soroush Vosoughi</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Modeling Cultural and Subcultural Variation in Code-Switched Discourse with Topic Annotation</p>
+                        <p class="paper-author">Nemika Tyagi, Nelvin Licona-Guevara, Olga Kellert</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">The Language of Bargaining: Linguistic Effects in LLM Negotiations</p>
+                        <p class="paper-author">Stuti Sinha, Himanshu Kumar, Aryan Raju Mandapati, Rakshit Sakhuja, Dhruv Kumar</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Cultural Markers and Narrative Homogeneity in AI-Generated Stories</p>
+                        <p class="paper-author">Shaily Bhatt, Supriti Vijay, Jeremiah Milbauer, Fernando Diaz</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Let’s Talk, Not Type: An Oral-First Multi-Agent Architecture for Guaraní</p>
+                        <p class="paper-author">Samantha Adorno, Akshata Kishore Moharir, Ratna Kandala</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Culture Affordance Atlas: Reconciling Object Diversity Through Functional Mapping</p>
+                        <p class="paper-author">Joan Nwatu, Longju Bai, Oana Ignat, Rada Mihalcea</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Cross-Cultural Value Awareness in Large Vision-Language Models</p>
+                        <p class="paper-author">Phillip Howard, Xin Su, Kathleen C. Fraser</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">VideoNorms: Benchmarking Cultural Norm Understanding of Video Language Models</p>
+                        <p class="paper-author">Nikhil Reddy Varimalla, Yunfei Xu, Meng Fan Wang, Arkadiy Saakyan, Smaranda Muresan</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Steering LLMs for Culturally Localized Generation</p>
+                        <p class="paper-author">Simran Khanuja, Hongbin Liu, Shujian Zhang, John Wheatley Lambert, Mingqing Chen, Rajiv Mathews, Lun Wang</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Cultural Mirrors, Distorted Reflections: How Language and Name Scripts Shape Ethnic Hierarchies in Western and Chinese LLMs</p>
+                        <p class="paper-author">Annabella Sakunkoo, Jonathan Sakunkoo</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Beyond 'One Language, One Script': Quantifying Orthographic Bias in Multilingual VLMs with PuMVR</p>
+                        <p class="paper-author">Prabhjot Singh, Bhushan Pawar, Madhu Reddiboina</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Are Vision Language Models Cross-Cultural Theory of Mind Reasoners?</p>
+                        <p class="paper-author">Zabir Al Nazi, G M Shahariar, MD. ABRAR HOSSAIN, Wei Peng</p>
+                    </div>
+
+
+
+                </div>
+
+                <h3 class="category-heading">Already Accepted Track</h3>
+                
+                <div class="paper-list">
+                    
+                    <div class="paper-item">
+                        <p class="paper-title">Reheat Nachos for Dinner? Evaluating AI Support for Cross-Cultural Communication of Neologisms.</p>
+                        <p class="paper-author">Dayeon Ki, Yu Hou, Rachel Rudinger, Hal Daumé III, Marine Carpuat, Fumeng Yang</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">SAFARI: A Community-Engaged Approach and Dataset of Stereotype Resources in the Sub-Saharan African Context</p>
+                        <p class="paper-author">Aishwarya Verma, Laud Ammah, Olivia Nercy Ndlovu Lucas, Andrew Zaldivar, Vinodkumar Prabhakaran, Sunipa Dev</p>
+                    </div>
+                    <div class="paper-item">
+                        <p class="paper-title">Carefully Considering Culture: Analyzing LLM Alignment in Single- and Multi-Cultural Settings using Cultural Consensus Theory</p>
+                        <p class="paper-author">Krishna Pothugunta, John P. Lalor</p>
+                    </div>
+
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+  <style>
+.workshop-link {
+    font-size: 18px;
+    text-decoration: none;
+    color: #71b0f4; 
+    font-weight: bold; 
+}
+
+.workshop-link:hover {
+    text-decoration: underline; 
+    color: #2035f0; 
+}
+
+.emoji {
+    display: inline-block;
+    margin-right: 10px; 
+    vertical-align: middle;
+}
+
+
+</style>
+
+
+<section id="previous">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 text-center">
+                <h2 class="section-heading">Previous Workshops</h2>
+                <hr class="primary">
+                <p>Check out the proceedings from previous years!</p>
+            </div>
+            <div class="row no-gutter">
+                <div class="col-md-8 col-lg-offset-2 text-center">
+                    <a href="/2025/" class="workshop-link">
+                        <span class="emoji">👉🏻</span> C3NLP @ NAACL 2025, Albuquerque, USA.
+                    </a>
+                </div>
+                <div class="col-md-8 col-lg-offset-2 text-center">
+                    <a href="https://sites.google.com/view/c3nlp/home" class="workshop-link">
+                        <span class="emoji">👉🏻</span> C3NLP @ ACL 2024, Bangkok, Thailand.
+                    </a>
+                </div>
+                <div class="col-md-8 col-lg-offset-2 text-center">
+                    <a href="https://sites.google.com/view/c3nlp-2023" class="workshop-link">
+                        <span class="emoji">👉🏻</span> C3NLP @ EACL 2023, Dubrovnik, Croatia.
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+  <style>
+.gallery-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px;
+    width: 100%;
+    max-width: 800px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 15 / 9; 
+    border-radius: 10px; 
+    transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.03); 
+}
+
+.all-link {
+    margin-top: 20px;
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.all-link:hover {
+    color: #0056b3;
+}
+
+</style>
+
+<section id="albums">
+    <div class="gallery-container">
+        <h2 class="section-heading">Past Event Album</h2>
+        <hr class="primary">
+        <div class="gallery-grid">
+            
+            <div class="gallery-item">
+                <img src="/img/c3nlp_2025/welcome.jpg" alt="Welcome">
+            </div>
+            <div class="gallery-item">
+                <img src="/img/c3nlp_2025/author_panel.jpg" alt="Author Panel">
+            </div>
+            <div class="gallery-item">
+                <img src="/img/c3nlp_2025/audience.jpg" alt="Audience">
+            </div>
+            <div class="gallery-item">
+                <img src="/img/c3nlp_2025/best_paper.jpg" alt="Best Paper Awards">
+            </div>
+        </div>
+        <a href="https://sites.google.com/view/c3nlp/event-album" class="all-link">View All Photos</a>
+    </div>
+    
+</section>
+
+  
+<style>
+    .common-icon {
+    width: 60px; /* 设置统一宽度 */
+    height: 60px; /* 设置统一高度 */
+    margin-bottom: 10px; /* 图标和文字的间距 */
+    }
+
+    .common-icon:hover {
+        transform: scale(1.1); /* 添加悬停效果 */
+        transition: transform 0.3s ease;
+    }
+
+    .fa-envelope-o {
+        font-size: 60px; /* 设置 Font Awesome 图标大小与 SVG 图标一致 */
+    }
+
+</style>
+
+<section id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 text-center">
+                <h2 class="section-heading">Contact and Follow us</h2>
+                <hr class="primary">
+                <p>Feel free to reach out if you have any questions or suggestions.</p>
+            </div>
+            <div class="row no-gutter">
+                <div class="col-md-6 text-center">
+                    <h4>Workshop Related</h4>
+                    <a href="mailto:c3nlp.committee@gmail.com">
+                        <i class="fa fa-envelope-o common-icon"></i>
+                        <p>c3nlp.committee@gmail.com</p>
+                    </a>
+                </div>
+                <div class="col-md-6 text-center">
+                    <h4>Website Related</h4>
+                    <a href="mailto:yong.cao@uni-tuebingen.de">
+                        <i class="fa fa-envelope-o common-icon"></i>
+                        <p>yong.cao@uni-tuebingen.de</p>
+                    </a>
+                </div>
+                <div class="col-md-6 text-center">
+                    <h4>Follow Us</h4>
+                    <a href="https://x.com/c3_nlp">
+                        <svg class="common-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                            <path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/>
+                        </svg>
+                        <p>on Twitter</p>
+                    </a>
+                </div>
+                <div class="col-md-6 text-center">
+                    <h4>Follow Us</h4>
+                    <a href="https://bsky.app/profile/c3nlp.bsky.social">
+                        <svg class="common-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                            <path d="M111.8 62.2C170.2 105.9 233 194.7 256 242.4c23-47.6 85.8-136.4 144.2-180.2c42.1-31.6 110.3-56 110.3 21.8c0 15.5-8.9 130.5-14.1 149.2C478.2 298 412 314.6 353.1 304.5c102.9 17.5 129.1 75.5 72.5 133.5c-107.4 110.2-154.3-27.6-166.3-62.9l0 0c-1.7-4.9-2.6-7.8-3.3-7.8s-1.6 3-3.3 7.8l0 0c-12 35.3-59 173.1-166.3 62.9c-56.5-58-30.4-116 72.5-133.5C100 314.6 33.8 298 15.7 233.1C10.4 214.4 1.5 99.4 1.5 83.9c0-77.8 68.2-53.4 110.3-21.8z"/>
+                        </svg>
+                        <p>on Bluesky</p>
+                    </a>
+                </div>                
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+
+  <script>
+    $(document).ready(function() {
+      $('.navbar-collapse').removeClass('in');
+      $('.navbar-collapse').css('height', 'auto');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include 2027/head.html %}
+</head>
+
+<body id="page-top">
+  {% include 2027/nav.html %}
+  {% include 2027/cfp.html %}
+  {% include 2027/dates.html %}
+  {% include 2027/organizers.html %}
+  {% include 2027/sponsorship.html %}
+  {% include 2027/previous.html %}
+  {% include 2027/albums.html %}
+  {% include 2027/contact.html %}
+
+  <script>
+    $(document).ready(function() {
+      $('.navbar-collapse').removeClass('in');
+      $('.navbar-collapse').css('height', 'auto');
+    });
+  </script>
+</body>
+</html>
